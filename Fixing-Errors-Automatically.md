@@ -48,6 +48,8 @@ PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 
 To automatically fix as many sniff violations as possible, use the `phpcbf` command instead of the `phpcs` command. While most of the PHPCS command line arguments can be used by PHPCBF, some are specific to reporting and will be ignored. Running PHPCBF with the `-h` or `--help` command line arguments will print a list of commands that PHPCBF will respond to. The output of `phpcbf -h` is shown below.
 ```text
+
+
 Usage:
   phpcbf [options] <file|directory>
 
@@ -120,6 +122,7 @@ Miscellaneous Options:
   -v                            Verbose output: Print processed files.
   -vv                           Verbose output: Print ruleset and token output.
   -vvv                          Verbose output: Print sniff processing information.
+
 ```
 
 When using the PHPCBF command, you do not need to specify a report type. PHPCBF will automatically make changes to your source files:

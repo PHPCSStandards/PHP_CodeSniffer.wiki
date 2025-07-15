@@ -26,6 +26,8 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 Running PHP_CodeSniffer with the `-h` or `--help` command line arguments will print a list of commands that PHP_CodeSniffer will respond to. The output of `phpcs -h` is shown below.
 
 ```text
+
+
 Usage:
   phpcs [options] <file|directory>
 
@@ -123,6 +125,7 @@ Miscellaneous Options:
   -v                             Verbose output: Print processed files.
   -vv                            Verbose output: Print ruleset and token output.
   -vvv                           Verbose output: Print sniff processing information.
+
 ```
 
 > [!NOTE]
