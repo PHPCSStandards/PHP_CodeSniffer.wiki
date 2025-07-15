@@ -34,7 +34,7 @@ There is a separate [Upgrade Guide for Sniff Developers and Integrators](https:/
   - [Removed sniff properties](#removed-sniff-properties)
   - [Ignore Annotation syntax](#ignore-annotation-syntax)
   - [Exit codes](#exit-codes)
-  - [[Upcoming] Branch rename in the PHP_CodeSniffer repo](#upcoming-branch-rename-in-the-php_codesniffer-repo)
+  - [[Upcoming] Branch rename in the PHP_CodeSniffer repository](#upcoming-branch-rename-in-the-php_codesniffer-repository)
 - [Notable other changes and new features](#notable-other-changes-and-new-features)
   - [Progress, error and debug output is now send to STDERR](#progress-error-and-debug-output-is-now-send-to-stderr)
   - [Files without extension can now be scanned](#files-without-extension-can-now-be-scanned)
@@ -50,7 +50,7 @@ There is a separate [Upgrade Guide for Sniff Developers and Integrators](https:/
 It is highly recommended to upgrade as soon as you are able.
 
 The PHP_CodeSniffer 3.x branch will no longer receive updates, with the exception of security fixes and runtime compatibility fixes for new PHP versions.
-This "limited support" will last a maximum of one year from the date of the PHP_Codesniffer 4.0.0 release.
+This "limited support" will last a maximum of one year from the date of the PHP_CodeSniffer 4.0.0 release.
 
 ### External Standards
 
@@ -314,7 +314,7 @@ CI scripts or git pre-commit hooks may be checking explicitly for specific exit 
 <p align="right"><a href="#table-of-contents">back to top</a></p>
 
 
-### [Upcoming] Branch rename in the PHP_CodeSniffer repo
+### [Upcoming] Branch rename in the PHP_CodeSniffer repository
 
 Just before the final 4.0.0 release, the PHP_CodeSniffer `master` branch will be renamed to `3.x` and the default branch will change to `4.x`.
 
@@ -336,7 +336,7 @@ Example changeset:
 
 Relative file references like `xsi:noNamespaceSchemaLocation="./vendor/squizlabs/php_codesniffer/phpcs.xsd"` will continue to be valid.
 
-##### Referencing the main branches in the repo
+##### Referencing the main branches in the repository
 
 If you reference a development version of PHP_CodeSniffer in your `composer.json` file or in CI scripts, those references will need to be updated.
 What to update these to, depends on your use-case.
