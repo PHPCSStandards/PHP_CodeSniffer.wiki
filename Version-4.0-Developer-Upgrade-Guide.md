@@ -25,7 +25,7 @@ There is a separate [Upgrade Guide for Ruleset Maintainers and End-Users](https:
 
 - [Should I upgrade ?](#should-i-upgrade-)
   - [Upgrade strategies](#upgrade-strategies)
-- [Upgrading the ruleset.xml file](#upgrading-the-rulesetxml-file)
+- [Upgrading the `ruleset.xml` file](#upgrading-the-rulesetxml-file)
 - [Upgrading Standards](#upgrading-standards)
   - [Support for external standards named "Internal" has been removed](#support-for-external-standards-named-internal-has-been-removed)
 - [Upgrading Custom Sniffs](#upgrading-custom-sniffs)
@@ -84,7 +84,7 @@ If your user-base is known to often combine multiple external standards, making 
 The vast majority of the below upgrade tasks will need to be executed in both cases, but there are some upgrade tasks which can only be executed once support for PHP_CodeSniffer 3.x is being dropped.
 
 
-## Upgrading the ruleset.xml file
+## Upgrading the `ruleset.xml` file
 
 See the [Upgrade Guide for Ruleset Maintainers and End-Users](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Version-4.0-User-Upgrade-Guide) for everything you need to know about upgrading the `ruleset.xml` file.
 
