@@ -6,9 +6,14 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 
 ## Table of contents
 
-* [About Automatic Fixing](#about-automatic-fixing)
-* [Using the PHP Code Beautifier and Fixer](#using-the-php-code-beautifier-and-fixer)
-* [Viewing Debug Information](#viewing-debug-information)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About Automatic Fixing](#about-automatic-fixing)
+- [Using the PHP Code Beautifier and Fixer](#using-the-php-code-beautifier-and-fixer)
+- [Viewing Debug Information](#viewing-debug-information)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ***
 

@@ -6,13 +6,18 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 
 ## Table of contents
 
-* [Getting Help from the Command Line](#getting-help-from-the-command-line)
-* [Checking Files and Folders](#checking-files-and-folders)
-* [Printing a Summary Report](#printing-a-summary-report)
-* [Printing Progress Information](#printing-progress-information)
-* [Specifying a Coding Standard](#specifying-a-coding-standard)
-* [Printing a List of Installed Coding Standards](#printing-a-list-of-installed-coding-standards)
-* [Listing Sniffs Inside a Coding Standard](#listing-sniffs-inside-a-coding-standard)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Getting Help from the Command Line](#getting-help-from-the-command-line)
+- [Checking Files and Folders](#checking-files-and-folders)
+- [Printing a Summary Report](#printing-a-summary-report)
+- [Printing Progress Information](#printing-progress-information)
+- [Specifying a Coding Standard](#specifying-a-coding-standard)
+- [Printing a List of Installed Coding Standards](#printing-a-list-of-installed-coding-standards)
+- [Listing Sniffs Inside a Coding Standard](#listing-sniffs-inside-a-coding-standard)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ***
 

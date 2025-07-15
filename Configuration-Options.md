@@ -6,28 +6,35 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 
 ## Table of contents
 
-* [Setting the default coding standard](#setting-the-default-coding-standard)
-* [Setting the default report format](#setting-the-default-report-format)
-* [Hiding warnings by default](#hiding-warnings-by-default)
-* [Showing progress by default](#showing-progress-by-default)
-* [Using colors in output by default](#using-colors-in-output-by-default)
-* [Changing the default severity levels](#changing-the-default-severity-levels)
-* [Setting the default report width](#setting-the-default-report-width)
-* [Setting the default encoding](#setting-the-default-encoding)
-* [Setting the default tab width](#setting-the-default-tab-width)
-* [Setting the installed standard paths](#setting-the-installed-standard-paths)
-* [Setting the PHP version](#setting-the-php-version)
-* [Ignoring errors when generating the exit code](#ignoring-errors-when-generating-the-exit-code)
-* [Ignoring warnings when generating the exit code](#ignoring-warnings-when-generating-the-exit-code)
-* [Ignoring non-auto-fixable issues when generating the exit code (PHP_CodeSniffer >= 4.0.0)](#ignoring-non-auto-fixable-issues-when-generating-the-exit-code-php_codesniffer--400)
-* Setting tool paths
-    * [CSSLint](#setting-the-path-to-csslint)
-    * [Google Closure Linter](#setting-the-path-to-the-google-closure-linter)
-    * [PHP](#setting-the-path-to-php)
-    * [JSHint](#setting-the-path-to-jshint)
-    * [JSLint](#setting-the-path-to-jslint)
-    * [JavaScript Lint](#setting-the-path-to-javascript-lint)
-    * [Zend Code Analyzer](#setting-the-path-to-the-zend-code-analyzer)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Setting the default coding standard](#setting-the-default-coding-standard)
+- [Setting the default report format](#setting-the-default-report-format)
+- [Hiding warnings by default](#hiding-warnings-by-default)
+- [Showing progress by default](#showing-progress-by-default)
+- [Using colors in output by default](#using-colors-in-output-by-default)
+- [Changing the default severity levels](#changing-the-default-severity-levels)
+- [Setting the default report width](#setting-the-default-report-width)
+- [Setting the default encoding](#setting-the-default-encoding)
+- [Setting the default tab width](#setting-the-default-tab-width)
+- [Setting the installed standard paths](#setting-the-installed-standard-paths)
+- [Setting the PHP version](#setting-the-php-version)
+- [Ignoring errors when generating the exit code](#ignoring-errors-when-generating-the-exit-code)
+- [Ignoring warnings when generating the exit code](#ignoring-warnings-when-generating-the-exit-code)
+- [Ignoring non-auto-fixable issues when generating the exit code (PHP_CodeSniffer >= 4.0.0)](#ignoring-non-auto-fixable-issues-when-generating-the-exit-code-php_codesniffer--400)
+- [Generic Coding Standard Configuration Options](#generic-coding-standard-configuration-options)
+  - [Setting the path to CSSLint](#setting-the-path-to-csslint)
+  - [Setting the path to the Google Closure Linter](#setting-the-path-to-the-google-closure-linter)
+  - [Setting the path to PHP](#setting-the-path-to-php)
+  - [Setting the path to JSHint](#setting-the-path-to-jshint)
+- [Squiz Coding Standard Configuration Options](#squiz-coding-standard-configuration-options)
+  - [Setting the path to JSLint](#setting-the-path-to-jslint)
+  - [Setting the path to JavaScript Lint](#setting-the-path-to-javascript-lint)
+- [Zend Coding Standard Configuration Options](#zend-coding-standard-configuration-options)
+  - [Setting the path to the Zend Code Analyzer](#setting-the-path-to-the-zend-code-analyzer)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ***
 
