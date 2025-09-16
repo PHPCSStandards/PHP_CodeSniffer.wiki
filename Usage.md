@@ -42,8 +42,7 @@ Scan targets:
   --ignore=<patterns>            Ignore files based on a comma-separated list of patterns matching files
                                  and/or directories.
   --extensions=<extensions>      Check files with the specified file extensions (comma-separated list).
-                                 Defaults to php,inc/php,js,css.
-                                 The type of the file can be specified using: ext/type; e.g. module/php,es/js.
+                                 Defaults to "php,inc".
   -l                             Check local directory only, no recursion.
 
 Rule Selection Options:
@@ -112,7 +111,7 @@ Configuration Options:
   This applies to the following options: "default_standard", "report_format", "tab_width", "encoding",
   "severity", "error_severity", "warning_severity", "show_warnings", "report_width", "show_progress", "quiet",
   "colors", "cache", "parallel", "installed_paths", "php_version", "ignore_errors_on_exit",
-  "ignore_warnings_on_exit".
+  "ignore_warnings_on_exit", "ignore_non_auto_fixable_on_exit".
   --config-show                  Show the configuration options which are currently stored in the applicable
                                  CodeSniffer.conf file.
   --config-set <key> <value>     Save a configuration option to the CodeSniffer.conf file.
@@ -309,7 +308,7 @@ PHP_CodeSniffer can print you a list of the coding standards that are installed 
 
 ```bash
 $ phpcs -i
-The installed coding standards are MySource, PEAR, PSR1, PSR2, PSR12, Squiz and Zend
+The installed coding standards are PEAR, PSR1, PSR2, PSR12, Squiz and Zend
 ```
 
 <p align="right"><a href="#table-of-contents">back to top</a></p>

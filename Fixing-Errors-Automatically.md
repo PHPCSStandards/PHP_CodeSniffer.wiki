@@ -64,8 +64,7 @@ Scan targets:
   --ignore=<patterns>           Ignore files based on a comma-separated list of patterns matching files and/or
                                 directories.
   --extensions=<extensions>     Check files with the specified file extensions (comma-separated list).
-                                Defaults to php,inc/php,js,css.
-                                The type of the file can be specified using: ext/type; e.g. module/php,es/js.
+                                Defaults to "php,inc".
   -l                            Check local directory only, no recursion.
 
 Rule Selection Options:
