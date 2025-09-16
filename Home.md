@@ -5,7 +5,7 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 -->
 
 PHP_CodeSniffer is a set of two PHP scripts:
-1. the main [`phpcs` script](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Usage) that tokenizes PHP, JavaScript and CSS files to detect violations of a defined coding standard; and
+1. the main [`phpcs` script](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Usage) that tokenizes PHP files to detect violations of a defined coding standard; and
 2. a [`phpcbf` script](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Fixing-Errors-Automatically) to automatically correct detected coding standard violations.
 
 PHP_CodeSniffer is an essential development tool that ensures your code remains clean and consistent.
