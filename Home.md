@@ -12,25 +12,32 @@ PHP_CodeSniffer is an essential development tool that ensures your code remains 
 
 A coding standard in PHP_CodeSniffer is a collection of sniff files. Each sniff file checks one part of the coding standard only. Each sniff can yield multiple error codes, a different one for each aspect of the code which was checked and found non-compliant.
 
-Multiple coding standards can be used within PHP_CodeSniffer so that the one installation can be used across multiple projects. The default coding standard used by PHP_CodeSniffer is the PEAR coding standard.
+Multiple coding standards can be used within PHP_CodeSniffer so that the one installation can be used across multiple projects.  
+As of PHP_CodeSniffer 4.0.0, the default coding standard used by PHP_CodeSniffer is the PSR12 coding standard (previously, this was the PEAR standard).
 
 ## Example
 
-To check a file against the PEAR coding standard, simply specify the file's location.
+To check a file against the PSR12 coding standard, simply specify the file's location.
 
 ```bash
-$ phpcs /path/to/code/myfile.php
+$ phpcs path/to/code/fileA.php
 
-FILE: /path/to/code/myfile.php
---------------------------------------------------------------------------------
-FOUND 5 ERROR(S) AFFECTING 2 LINE(S)
---------------------------------------------------------------------------------
-  2 | ERROR | Missing file doc comment
- 20 | ERROR | PHP keywords must be lowercase; expected "false" but found "FALSE"
- 47 | ERROR | Line not indented correctly; expected 4 spaces but found 1
- 51 | ERROR | Missing function doc comment
- 88 | ERROR | Line not indented correctly; expected 9 spaces but found 6
---------------------------------------------------------------------------------
+FILE: path/to/code/fileA.php
+----------------------------------------------------------------------------------------------------
+FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
+----------------------------------------------------------------------------------------------------
+  1 | ERROR   | [x] Header blocks must be separated by a single blank line
+ 10 | ERROR   | [x] Expected 0 spaces after opening parenthesis; 1 found
+ 10 | ERROR   | [x] PHP parameter type declarations must be lowercase; expected "string" but found
+    |         |     "String"
+ 10 | ERROR   | [x] Expected 1 space between type hint and argument "$param"; 2 found
+ 12 | WARNING | [ ] Line exceeds 120 characters; contains 136 characters
+ 13 | ERROR   | [x] Line indented incorrectly; expected at least 8 spaces, found 4
+ 13 | ERROR   | [x] TRUE, FALSE and NULL must be lowercase; expected "false" but found "FALSE"
+----------------------------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 6 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+----------------------------------------------------------------------------------------------------
+
 ```
 
 Or, if you wish to check an entire directory, you can specify the directory location instead of a file.
@@ -38,23 +45,42 @@ Or, if you wish to check an entire directory, you can specify the directory loca
 ```bash
 $ phpcs /path/to/code
 
-FILE: /path/to/code/myfile.php
---------------------------------------------------------------------------------
-FOUND 5 ERROR(S) AFFECTING 5 LINE(S)
---------------------------------------------------------------------------------
-  2 | ERROR | Missing file doc comment
- 20 | ERROR | PHP keywords must be lowercase; expected "false" but found "FALSE"
- 47 | ERROR | Line not indented correctly; expected 4 spaces but found 1
- 51 | ERROR | Missing function doc comment
- 88 | ERROR | Line not indented correctly; expected 9 spaces but found 6
---------------------------------------------------------------------------------
+FILE: path/to/code/fileA.php
+----------------------------------------------------------------------------------------------------
+FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
+----------------------------------------------------------------------------------------------------
+  1 | ERROR   | [x] Header blocks must be separated by a single blank line
+ 10 | ERROR   | [x] Expected 0 spaces after opening parenthesis; 1 found
+ 10 | ERROR   | [x] PHP parameter type declarations must be lowercase; expected "string" but found
+    |         |     "String"
+ 10 | ERROR   | [x] Expected 1 space between type hint and argument "$param"; 2 found
+ 12 | WARNING | [ ] Line exceeds 120 characters; contains 136 characters
+ 13 | ERROR   | [x] Line indented incorrectly; expected at least 8 spaces, found 4
+ 13 | ERROR   | [x] TRUE, FALSE and NULL must be lowercase; expected "false" but found "FALSE"
+----------------------------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 6 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+----------------------------------------------------------------------------------------------------
 
-FILE: /path/to/code/yourfile.php
---------------------------------------------------------------------------------
-FOUND 1 ERROR(S) AND 1 WARNING(S) AFFECTING 1 LINE(S)
---------------------------------------------------------------------------------
- 21 | ERROR   | PHP keywords must be lowercase; expected "false" but found
-    |         | "FALSE"
- 21 | WARNING | Equals sign not aligned with surrounding assignments
---------------------------------------------------------------------------------
+
+FILE: path/to/code/fileC.php
+------------------------------------------------------------------------
+FOUND 0 ERRORS AND 2 WARNINGS AFFECTING 2 LINES
+------------------------------------------------------------------------
+ 4 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
+ 5 | WARNING | [ ] Line exceeds 120 characters; contains 132 characters
+------------------------------------------------------------------------
+PHPCBF CAN FIX THE 1 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+------------------------------------------------------------------------
+
+
+FILE: path/to/code/fileB.php
+----------------------------------------------------------------------------------------------
+FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
+----------------------------------------------------------------------------------------------
+ 3 | ERROR   | [x] PHP keywords must be lowercase; expected "namespace" but found "NAMESPACE"
+ 6 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
+----------------------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+----------------------------------------------------------------------------------------------
+
 ```
