@@ -45,23 +45,6 @@ Or, if you wish to check an entire directory, you can specify the directory loca
 ```bash
 $ phpcs /path/to/code
 
-FILE: path/to/code/fileA.php
-----------------------------------------------------------------------------------------------------
-FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
-----------------------------------------------------------------------------------------------------
-  1 | ERROR   | [x] Header blocks must be separated by a single blank line
- 10 | ERROR   | [x] Expected 0 spaces after opening parenthesis; 1 found
- 10 | ERROR   | [x] PHP parameter type declarations must be lowercase; expected "string" but found
-    |         |     "String"
- 10 | ERROR   | [x] Expected 1 space between type hint and argument "$param"; 2 found
- 12 | WARNING | [ ] Line exceeds 120 characters; contains 136 characters
- 13 | ERROR   | [x] Line indented incorrectly; expected at least 8 spaces, found 4
- 13 | ERROR   | [x] TRUE, FALSE and NULL must be lowercase; expected "false" but found "FALSE"
-----------------------------------------------------------------------------------------------------
-PHPCBF CAN FIX THE 6 MARKED SNIFF VIOLATIONS AUTOMATICALLY
-----------------------------------------------------------------------------------------------------
-
-
 FILE: path/to/code/fileC.php
 ------------------------------------------------------------------------
 FOUND 0 ERRORS AND 2 WARNINGS AFFECTING 2 LINES
@@ -82,5 +65,22 @@ FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
 ----------------------------------------------------------------------------------------------
 PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 ----------------------------------------------------------------------------------------------
+
+
+FILE: path/to/code/fileA.php
+----------------------------------------------------------------------------------------------------
+FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
+----------------------------------------------------------------------------------------------------
+  1 | ERROR   | [x] Header blocks must be separated by a single blank line
+ 10 | ERROR   | [x] Expected 0 spaces after opening parenthesis; 1 found
+ 10 | ERROR   | [x] PHP parameter type declarations must be lowercase; expected "string" but found
+    |         |     "String"
+ 10 | ERROR   | [x] Expected 1 space between type hint and argument "$param"; 2 found
+ 12 | WARNING | [ ] Line exceeds 120 characters; contains 136 characters
+ 13 | ERROR   | [x] Line indented incorrectly; expected at least 8 spaces, found 4
+ 13 | ERROR   | [x] TRUE, FALSE and NULL must be lowercase; expected "false" but found "FALSE"
+----------------------------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 6 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+----------------------------------------------------------------------------------------------------
 
 ```
