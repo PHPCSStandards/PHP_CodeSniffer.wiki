@@ -20,7 +20,7 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
     - [3. Namespace and class name](#3-namespace-and-class-name)
     - [Examples](#examples)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

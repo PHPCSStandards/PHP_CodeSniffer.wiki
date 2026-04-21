@@ -53,7 +53,7 @@ There is a separate [Upgrade Guide for Ruleset Maintainers and End-Users](https:
   - [For standards using their own test framework](#for-standards-using-their-own-test-framework)
   - [For standards using the PHPCS native test framework](#for-standards-using-the-phpcs-native-test-framework)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

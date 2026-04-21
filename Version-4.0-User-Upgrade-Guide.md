@@ -35,7 +35,7 @@ There is a separate [Upgrade Guide for Sniff Developers and Integrators](https:/
   - [Array properties can now extend default property values](#array-properties-can-now-extend-default-property-values)
   - [My scans are failing on a "No files were checked" error](#my-scans-are-failing-on-a-no-files-were-checked-error)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

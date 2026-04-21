@@ -13,7 +13,7 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 - [Using the PHP Code Beautifier and Fixer](#using-the-php-code-beautifier-and-fixer)
 - [Viewing Debug Information](#viewing-debug-information)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

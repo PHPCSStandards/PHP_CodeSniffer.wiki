@@ -78,7 +78,7 @@ For more information about changing sniff behaviour by customising your ruleset,
   - [Squiz.CSS.ForbiddenStyles (PHP_CodeSniffer < 4.0.0)](#squizcssforbiddenstyles-php_codesniffer--400)
   - [Squiz.CSS.Indentation (PHP_CodeSniffer < 4.0.0)](#squizcssindentation-php_codesniffer--400)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

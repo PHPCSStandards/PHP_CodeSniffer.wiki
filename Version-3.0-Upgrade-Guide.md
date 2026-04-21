@@ -31,7 +31,7 @@ PHP_CodeSniffer version 3 contains a large number of core changes and breaks bac
 - [Upgrading Custom Reports](#upgrading-custom-reports)
   - [Supporting Concurrency](#supporting-concurrency)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

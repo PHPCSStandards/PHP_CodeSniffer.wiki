@@ -32,7 +32,7 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
   - [Setting the path to JavaScript Lint (PHP_CodeSniffer < 4.0.0)](#setting-the-path-to-javascript-lint-php_codesniffer--400)
   - [Setting the path to the Zend Code Analyzer (PHP_CodeSniffer < 4.0.0)](#setting-the-path-to-the-zend-code-analyzer-php_codesniffer--400)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

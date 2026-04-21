@@ -21,7 +21,7 @@ Sniffs need to follow [strict directory layout and naming conventions](https://g
 - [DisallowHashCommentsSniff.php](#disallowhashcommentssniffphp)
 - [Results](#results)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 

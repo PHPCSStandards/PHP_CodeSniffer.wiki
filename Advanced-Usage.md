@@ -29,7 +29,7 @@ Submit a PR to that repository updating the relevant file in the /wiki/ subdirec
 - [Quieting Output](#quieting-output)
 - [Understanding the Exit Codes](#understanding-the-exit-codes)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+<!-- END doctoc -->
 
 ***
 
