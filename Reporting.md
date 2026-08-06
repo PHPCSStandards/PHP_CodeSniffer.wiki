@@ -282,7 +282,7 @@ $ phpcs --report=checkstyle /path/to/code
 ```
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<checkstyle version="4.0.1">
+<checkstyle version="4.0.4">
 <file name="path/to/code/fileA.php">
  <error line="1" column="1" severity="error" message="Header blocks must be separated by a single blank line" source="PSR12.Files.FileHeader.SpacingAfterTagBlock"/>
  <error line="10" column="24" severity="error" message="Expected 0 spaces after opening parenthesis; 1 found" source="Squiz.Functions.FunctionDeclarationArgumentSpacing.SpacingAfterOpen"/>
@@ -572,7 +572,7 @@ $ phpcs --report=junit /path/to/code
 ```
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="PHP_CodeSniffer 4.0.1" errors="0" tests="7" failures="6">
+<testsuites name="PHP_CodeSniffer 4.0.4" errors="0" tests="7" failures="6">
 <testsuite name="path/to/code/fileA.php" errors="0" tests="6" failures="6">
  <testcase name="PSR12.Files.FileHeader.SpacingAfterTagBlock at path/to/code/fileA.php (1:1)">
   <failure type="error" message="Header blocks must be separated by a single blank line"/>
@@ -668,7 +668,7 @@ $ phpcs --report=xml /path/to/code
 ```
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<phpcs version="4.0.1">
+<phpcs version="4.0.4">
 <file name="path/to/code/fileA.php" errors="6" warnings="0" fixable="6">
     <error line="1" column="1" source="PSR12.Files.FileHeader.SpacingAfterTagBlock" severity="5" fixable="1">Header blocks must be separated by a single blank line</error>
     <error line="10" column="24" source="Squiz.Functions.FunctionDeclarationArgumentSpacing.SpacingAfterOpen" severity="5" fixable="1">Expected 0 spaces after opening parenthesis; 1 found</error>
