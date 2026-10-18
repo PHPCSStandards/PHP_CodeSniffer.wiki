@@ -56,6 +56,17 @@ PHPCBF CAN FIX THE 1 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 ------------------------------------------------------------------------
 
 
+FILE: path/to/code/fileB.php
+----------------------------------------------------------------------------------------------
+FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
+----------------------------------------------------------------------------------------------
+ 3 | ERROR   | [x] PHP keywords must be lowercase; expected "namespace" but found "NAMESPACE"
+ 6 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
+----------------------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+----------------------------------------------------------------------------------------------
+
+
 FILE: path/to/code/fileA.php
 ----------------------------------------------------------------------------------------------------
 FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
@@ -71,16 +82,5 @@ FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
 ----------------------------------------------------------------------------------------------------
 PHPCBF CAN FIX THE 6 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 ----------------------------------------------------------------------------------------------------
-
-
-FILE: path/to/code/fileB.php
-----------------------------------------------------------------------------------------------
-FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
-----------------------------------------------------------------------------------------------
- 3 | ERROR   | [x] PHP keywords must be lowercase; expected "namespace" but found "NAMESPACE"
- 6 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
-----------------------------------------------------------------------------------------------
-PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
-----------------------------------------------------------------------------------------------
 
 ```
