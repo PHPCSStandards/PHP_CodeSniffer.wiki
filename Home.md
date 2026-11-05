@@ -45,17 +45,6 @@ Or, if you wish to check an entire directory, you can specify the directory loca
 ```bash
 $ phpcs /path/to/code
 
-FILE: path/to/code/fileC.php
-------------------------------------------------------------------------
-FOUND 0 ERRORS AND 2 WARNINGS AFFECTING 2 LINES
-------------------------------------------------------------------------
- 4 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
- 5 | WARNING | [ ] Line exceeds 120 characters; contains 132 characters
-------------------------------------------------------------------------
-PHPCBF CAN FIX THE 1 MARKED SNIFF VIOLATIONS AUTOMATICALLY
-------------------------------------------------------------------------
-
-
 FILE: path/to/code/fileB.php
 ----------------------------------------------------------------------------------------------
 FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
@@ -65,6 +54,17 @@ FOUND 1 ERROR AND 1 WARNING AFFECTING 2 LINES
 ----------------------------------------------------------------------------------------------
 PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 ----------------------------------------------------------------------------------------------
+
+
+FILE: path/to/code/fileC.php
+------------------------------------------------------------------------
+FOUND 0 ERRORS AND 2 WARNINGS AFFECTING 2 LINES
+------------------------------------------------------------------------
+ 4 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
+ 5 | WARNING | [ ] Line exceeds 120 characters; contains 132 characters
+------------------------------------------------------------------------
+PHPCBF CAN FIX THE 1 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+------------------------------------------------------------------------
 
 
 FILE: path/to/code/fileA.php
