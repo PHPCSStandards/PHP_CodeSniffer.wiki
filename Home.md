@@ -56,6 +56,17 @@ PHPCBF CAN FIX THE 2 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 ----------------------------------------------------------------------------------------------
 
 
+FILE: path/to/code/fileC.php
+------------------------------------------------------------------------
+FOUND 0 ERRORS AND 2 WARNINGS AFFECTING 2 LINES
+------------------------------------------------------------------------
+ 4 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
+ 5 | WARNING | [ ] Line exceeds 120 characters; contains 132 characters
+------------------------------------------------------------------------
+PHPCBF CAN FIX THE 1 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+------------------------------------------------------------------------
+
+
 FILE: path/to/code/fileA.php
 ----------------------------------------------------------------------------------------------------
 FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
@@ -71,16 +82,5 @@ FOUND 6 ERRORS AND 1 WARNING AFFECTING 4 LINES
 ----------------------------------------------------------------------------------------------------
 PHPCBF CAN FIX THE 6 MARKED SNIFF VIOLATIONS AUTOMATICALLY
 ----------------------------------------------------------------------------------------------------
-
-
-FILE: path/to/code/fileC.php
-------------------------------------------------------------------------
-FOUND 0 ERRORS AND 2 WARNINGS AFFECTING 2 LINES
-------------------------------------------------------------------------
- 4 | WARNING | [x] Usage of ELSE IF is discouraged; use ELSEIF instead
- 5 | WARNING | [ ] Line exceeds 120 characters; contains 132 characters
-------------------------------------------------------------------------
-PHPCBF CAN FIX THE 1 MARKED SNIFF VIOLATIONS AUTOMATICALLY
-------------------------------------------------------------------------
 
 ```
